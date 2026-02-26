@@ -2,7 +2,7 @@
 
 ###
 
-<h4 align="left">My name is Zahra and I'm a Front-End Developer from Morocco</h4>
+<h4 align="left">My name is Zahra and I'm a Full-stack Developer from Morocco</h4>
 
 ###
 
