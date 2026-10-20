@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">Hi there 👋<br><br>✨ Creating bugs since 2023  <br>
+<p align="left">Hi there 👋<br><br>✨ Solving bugs since 2023  <br>
 
 ###
 
