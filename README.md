@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">Hi there 👋<br><br>✨ Creating bugs since 2023  <br>📚 I'm currently learning  Web Development  <br>🎯 Goals: Become a skilled Full-Stack Developer and contribute to open-source projects  <br>🎲 Fun fact: I drink more coffee than my code consumes memory ☕💻</p>
+<p align="left">Hi there 👋<br><br>✨ Creating bugs since 2023  <br>
 
 ###
 
