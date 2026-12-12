@@ -10,7 +10,15 @@
 
 ###
 
-<p align="left">Hi there 👋<br><br>✨ Solving bugs since 2023  <br>
+<p align="left">Hi there 👋<br><br>
+
+I'm a Full-Stack Developer passionate about building modern web applications and continuously improving my skills.
+
+- 🔭 Currently working on my **personal portfolio website** and a **full-stack e-commerce project** to showcase my skills and projects.
+- 💻 Interested in Full-Stack Development and Artificial Intelligence.
+- 🌱 Always learning, building, and exploring new technologies.
+- 🎯 Focused on growing as a developer and contributing to real-world projects.
+- ✨ Solving bugs since 2023  <br>
 
 ###
 
